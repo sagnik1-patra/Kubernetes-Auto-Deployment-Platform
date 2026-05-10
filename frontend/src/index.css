@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-900 text-slate-200 antialiased font-sans selection:bg-kuber-500/30;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-dark-800/60 backdrop-blur-md border border-slate-700/50 shadow-xl shadow-black/20;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-kuber-600 to-kuber-500 hover:from-kuber-500 hover:to-kuber-400 text-white font-medium py-2 px-4 rounded-lg shadow-lg shadow-kuber-500/25 transition-all active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-700 hover:bg-dark-600 border border-slate-600 text-slate-200 font-medium py-2 px-4 rounded-lg transition-all active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+  }
+  
+  .input-field {
+    @apply bg-dark-900/50 border border-slate-700 focus:border-kuber-500 focus:ring-1 focus:ring-kuber-500 rounded-lg py-2 px-3 text-slate-200 placeholder-slate-500 w-full outline-none transition-all;
+  }
+}
+
+/* Custom Scrollbar for Terminals */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
